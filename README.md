@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 101**
+**Nuggets: 120**
 
-**Dallas Mavericks: 120**
+**Utah Jazz: 107**
 
-Nuggets Lost 😿
+Nuggets Won! 🎉
 
