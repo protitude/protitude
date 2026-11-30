@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 120**
+**Nuggets: 105**
 
-**Utah Jazz: 107**
+**Toronto Raptors: 118**
 
-Nuggets Won! 🎉
+Nuggets Lost 😿
 
