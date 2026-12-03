@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 105**
+**Nuggets: 103**
 
-**Toronto Raptors: 118**
+**Philadelphia 76ers: 119**
 
 Nuggets Lost 😿
 
