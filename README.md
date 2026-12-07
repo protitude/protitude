@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 103**
+**Nuggets: 115**
 
-**Philadelphia 76ers: 119**
+**Sacramento Kings: 102**
 
-Nuggets Lost 😿
+Nuggets Won! 🎉
 
