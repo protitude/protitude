@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 115**
+**Nuggets: 0**
 
-**Sacramento Kings: 102**
+**Golden State Warriors: 0**
 
-Nuggets Won! 🎉
+Nuggets Lost 😿
 
