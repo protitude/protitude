@@ -18,7 +18,7 @@
 
 **Nuggets: 0**
 
-**Golden State Warriors: 0**
+**Utah Jazz: 0**
 
 Nuggets Lost 😿
 
