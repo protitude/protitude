@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 0**
+**Nuggets: 120**
 
-**Portland Trail Blazers: 0**
+**Portland Trail Blazers: 111**
 
-Nuggets Lost 😿
+Nuggets Won! 🎉
 
