@@ -18,7 +18,7 @@
 
 **Nuggets: 0**
 
-**Utah Jazz: 0**
+**Portland Trail Blazers: 0**
 
 Nuggets Lost 😿
 
