@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 120**
+**Nuggets: 115**
 
-**Portland Trail Blazers: 111**
+**Atlanta Hawks: 122**
 
-Nuggets Won! 🎉
+Nuggets Lost 😿
 
