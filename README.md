@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 115**
+**Nuggets: 106**
 
-**Atlanta Hawks: 122**
+**Los Angeles Lakers: 114**
 
 Nuggets Lost 😿
 
