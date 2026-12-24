@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 126**
+**Nuggets: 132**
 
-**LA Clippers: 88**
+**Los Angeles Lakers: 110**
 
 Nuggets Won! 🎉
 
