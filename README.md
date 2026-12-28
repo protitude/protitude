@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 116**
+**Nuggets: 125**
 
-**Golden State Warriors: 108**
+**Indiana Pacers: 102**
 
 Nuggets Won! 🎉
 
