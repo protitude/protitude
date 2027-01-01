@@ -16,9 +16,9 @@
 
 ## Latest Nuggets Scores
 
-**Nuggets: 101**
+**Nuggets: 123**
 
-**Minnesota Timberwolves: 113**
+**Minnesota Timberwolves: 114**
 
-Nuggets Lost 😿
+Nuggets Won! 🎉
 
